@@ -33,7 +33,7 @@ g.closePath();
 }
 function draw(t) {
 g.setTransform(D, 0, 0, D, 0, 0); g.clearRect(0, 0, S, S);
-g.translate(H, H); g.scale(.6, .6); g.lineJoin = g.lineCap = "round";
+g.translate(H, H); g.scale(.4, .4); g.lineJoin = g.lineCap = "round";
 if (hot) g.rotate(-.3);
 const flames = hot ? GLOVE : ARROW, body = hot ? [HAND, CUFF] : [HEAD, TAIL];
 const all = k => { g.beginPath(); flames.forEach((f, i) => tongue(f, i, t, k)); };
@@ -47,7 +47,7 @@ const ex = [-14, 30, 12][i] + Math.sin(t * 4 + i * 2) * 4 - vx * q, ey = 16 - q 
 g.beginPath(); g.moveTo(ex, ey - r * 2); g.lineTo(ex + r, ey); g.lineTo(ex, ey + r); g.lineTo(ex - r, ey); g.closePath();
 g.lineWidth = 2; g.strokeStyle = INK; g.stroke(); g.fillStyle = RED; g.fill();
 }
-edge(3, PAPER); g.fillStyle = INK; body.forEach(b => g.fill(b));
+edge(3.6, PAPER); g.fillStyle = INK; body.forEach(b => g.fill(b));
 if (hot) { g.lineWidth = 1.5; g.strokeStyle = PAPER; g.stroke(LINES); }
 }
 const place = () => { c.style.transform = `translate3d(${x - H}px,${y - H}px,0)`; };
