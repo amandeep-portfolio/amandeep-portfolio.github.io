@@ -33,7 +33,7 @@ g.closePath();
 }
 function draw(t) {
 g.setTransform(D, 0, 0, D, 0, 0); g.clearRect(0, 0, S, S);
-g.translate(H, H); g.lineJoin = g.lineCap = "round";
+g.translate(H, H); g.scale(.6, .6); g.lineJoin = g.lineCap = "round";
 if (hot) g.rotate(-.3);
 const flames = hot ? GLOVE : ARROW, body = hot ? [HAND, CUFF] : [HEAD, TAIL];
 const all = k => { g.beginPath(); flames.forEach((f, i) => tongue(f, i, t, k)); };
