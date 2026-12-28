@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amandeep Singh, video editor and AI creator</title>
+<meta name="description" content="Portfolio of Amandeep Singh: brand films, AI film, UGC, real estate, explainers and speed ramp edits.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/ASExtended-Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Amandeep Singh, back to top">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#mark"/></svg>
+    <span>Amandeep Singh</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 100 100">
+    <!-- an A that has been cut: the top half slips one frame to the right -->
+    <path d="M57 10 L77 48 H37 Z"/>
+    <path d="M23 54 H69 L88 90 H62 L55 76 H37 L30 90 H4 Z"/>
+  </symbol>
+</svg>
+
+<main id="top">
+  <section class="stage" id="stage" data-nav="ink" aria-label="Introduction">
+    <div class="pin" id="pin">
+      <div class="hero" id="hero">
+        <div class="bar" aria-hidden="true"></div>
+        <h1 class="word"><canvas id="word" aria-hidden="true"></canvas><span class="sr">Amandeep Singh, video editor and AI creator</span></h1>
+        <p class="role role-l">Video editor</p>
+        <p class="role role-r">AI creator</p>
+        <i class="x x1"></i><i class="x x2"></i><i class="x x3"></i><i class="x x4"></i>
+        <i class="x x5"></i><i class="x x6"></i><i class="x x7"></i><i class="x x8"></i>
+      </div>
+
+      <div class="wheel" id="wheel"></div>
+
+      <div class="hub" id="hub">
+        <svg class="ring" id="ring" viewBox="-100 -100 200 200" aria-hidden="true">
+          <circle r="97" pathLength="120"/>
+        </svg>
+        <div class="hub-text">
+          <svg class="tick" viewBox="0 0 20 16" aria-hidden="true"><path d="M10 0 20 16H0Z"/></svg>
+          <h2 id="hubTitle"></h2>
+          <p id="hubMeta"></p>
+          <button class="btn" id="hubBtn" type="button"></button>
+        </div>
+      </div>
+
+      <button class="step step-p" id="prev" type="button" aria-label="Previous card"><svg viewBox="0 0 16 20"><path d="M16 0V20L0 10Z"/></svg></button>
+      <button class="step step-n" id="next" type="button" aria-label="Next card"><svg viewBox="0 0 16 20"><path d="M0 0V20L16 10Z"/></svg></button>
+    </div>
+  </section>
+
+  <section class="work" id="work" data-nav="light">
+    <div class="work-head">
+      <h2>All the work</h2>
+      <p id="workHint">Move across a frame to scrub through it. Click to play it with sound.</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter films by type"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="about" id="about" data-nav="ink">
+    <figure><img src="media/portrait.jpg" width="900" height="1200" alt="Amandeep Singh in a leather jacket and rimless sunglasses, looking to the side" loading="lazy"></figure>
+    <div class="about-text">
+      <h2>I cut to the beat, and generate what the camera missed.</h2>
+      <p>I’m Amandeep, a B.Tech computer science graduate who edits video and makes AI films. Most of my work is short and vertical: brand films, UGC, property reels, explainers and speed ramps.</p>
+      <p>I care about pacing first. The music sets the rhythm, the story decides the cut, and AI fills in the shots that would be too costly or impossible to film.</p>
+      <h3>What I work in</h3>
+      <dl>
+        <div><dt>Premiere Pro</dt><dd>Editing, beat sync, colour</dd></div>
+        <div><dt>After Effects</dt><dd>Motion graphics, captions</dd></div>
+        <div><dt>Google Flow</dt><dd>AI video generation</dd></div>
+        <div><dt>CapCut and VN</dt><dd>Fast reels, mobile edits</dd></div>
+        <div><dt>Canva</dt><dd>Thumbnails, social graphics</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" data-nav="ink">
+    <h2 class="word"><canvas id="word2" aria-hidden="true"></canvas><span class="sr">Let’s work together</span></h2>
+    <p class="contact-lead">Send the footage, the script or just the idea.</p>
+    <div class="contact-links">
+      <a id="mail" href="#"></a>
+      <a id="tel" href="#"></a>
+    </div>
+    <button class="btn" id="copy" type="button">Copy email</button>
+  </section>
+</main>
+
+<dialog class="player" id="player" aria-labelledby="pTitle">
+  <div class="player-in">
+    <video id="pVideo" controls playsinline></video>
+    <div class="player-side">
+      <h2 id="pTitle"></h2>
+      <p id="pMeta"></p>
+      <div class="player-nav">
+        <button class="btn" id="pPrev" type="button">Previous</button>
+        <button class="btn" id="pNext" type="button">Next</button>
+        <button class="btn" id="pClose" type="button">Close</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<noscript><p style="padding:2rem">This portfolio needs JavaScript to show the films.</p></noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
